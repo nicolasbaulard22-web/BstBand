@@ -1,0 +1,60 @@
+* { box-sizing: border-box; }
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f1115;
+  color: #f3f4f6;
+  margin: 0;
+  padding: 20px;
+}
+.top { margin-bottom: 16px; }
+h1 { margin: 0 0 12px 0; }
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.bar input[type="number"] {
+  width: 68px;
+  padding: 5px;
+  background: #1f2430;
+  color: #fff;
+  border: 1px solid #343b4e;
+  border-radius: 6px;
+}
+.grid { overflow-x: auto; padding-bottom: 8px; }
+.track {
+  display: grid;
+  grid-template-columns: 185px repeat(16, minmax(26px, 1fr));
+  gap: 6px;
+  margin-bottom: 8px;
+  align-items: center;
+  min-width: 680px;
+}
+.meta {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.meta span { min-width: 72px; font-size: 0.9rem; }
+.meta input[type="range"] { width: 65px; }
+button {
+  background: #1f2430;
+  color: #fff;
+  border: 1px solid #343b4e;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+button.pad { height: 34px; padding: 0; }
+button.active { background: #38bdf8; color: #06131a; font-weight: 700; }
+button.playing { outline: 2px solid #facc15; }
+button.rec.recording { background: #ef4444; border-color: #ef4444; }
+.voice-box {
+  margin-top: 16px;
+  padding: 12px;
+  background: #161a22;
+  border-radius: 8px;
+}
+.voice-box audio { width: 100%; margin-top: 8px; }
+#download { display: none; color: #38bdf8; }
