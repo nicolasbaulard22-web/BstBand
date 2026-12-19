@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BstBand</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>BstBand</h1>
+    <div class="bar">
+      <button id="toggle">Play</button>
+      <label>BPM <input id="bpm" type="number" value="110" min="60" max="180" /></label>
+      <button id="clear">Effacer</button>
+      <button id="rec" class="rec">Enregistrer micro</button>
+      <a id="download" download="bstband-prise.webm">Télécharger la prise</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="grid" class="grid"></section>
+    <section class="voice-box">
+      <strong>Prise micro :</strong>
+      <audio id="playback" controls></audio>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
